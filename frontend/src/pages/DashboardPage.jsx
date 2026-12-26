@@ -226,7 +226,7 @@ export default function DashboardPage({ user, tasks, sessions, analytics, onNavi
           <div>
             <h2 className="text-lg font-extrabold text-slate-900 tracking-tight">Highest-Priority Deadlines</h2>
             <p className="text-xs text-slate-500 mt-0.5">
-              Ranked dynamically with <span className="font-mono font-semibold text-slate-700">P = 0.40U + 0.25D + 0.20I + 0.15R</span>
+              Ranked dynamically by urgency, difficulty, importance, and revision need
             </p>
           </div>
           <button

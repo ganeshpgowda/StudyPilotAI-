@@ -107,7 +107,7 @@ const GUIDE_SECTIONS = [
       'Inspect the U (40%), D (25%), I (20%), and R (15%) breakdown on every task card.',
       'Filter by All / Pending / Completed and toggle the check circle when done.',
     ],
-    output: 'A priority-ranked task list using P = 0.40U + 0.25D + 0.20I + 0.15R that drives your Adaptive Planner schedule.',
+    output: 'A priority-ranked task list based on urgency, difficulty, importance, and revision need that drives your Adaptive Planner schedule.',
   },
   {
     id: 'calendar',
